@@ -1,4 +1,4 @@
-# Hi, I'm Thang Tran 👋
+# Hi, I'm Thang Tran 
 
 ## About Me
 
@@ -6,12 +6,12 @@ I'm a Computer Science student passionate about learning and building practical 
 
 My current interests include:
 
-- 🤖 Artificial Intelligence (AI)
-- 🧠 Machine Learning
-- 💻 Software Development
-- 🌐 Computer Networks
-- 🔒 Cybersecurity
-
+-  Artificial Intelligence (AI)
+-  Machine Learning
+-  Software Development
+-  Computer Networks
+-  Cybersecurity
+-  devops
 I enjoy learning new technologies, solving algorithmic problems, and continuously improving my programming skills.
 
 ---
@@ -27,7 +27,8 @@ I enjoy learning new technologies, solving algorithmic problems, and continuousl
 - SQL
 - Git & GitHub
 - Docker
-
+- CI/CD
+- MCP
 ---
 
 ## Technical Skills
@@ -38,7 +39,8 @@ I enjoy learning new technologies, solving algorithmic problems, and continuousl
 - Java
 - C++
 - SQL
-
+- Html,Javascript,CSS
+- 
 ### Technologies & Tools
 
 - Git
@@ -62,7 +64,7 @@ I enjoy learning new technologies, solving algorithmic problems, and continuousl
 
 ## Featured Projects
 
-🚧 Projects are currently under development.
+ Projects are currently under development.
 
 As I continue learning, this section will be updated with practical projects covering:
 
@@ -106,8 +108,8 @@ LinkedIn
 
 Email
 
-> Coming Soon
+> thangdanglk@gmail.com
 
 ---
 
-⭐ Thank you for visiting my GitHub profile!
+ Thank you for visiting my GitHub profile!
