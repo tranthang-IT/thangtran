@@ -17,7 +17,7 @@ I enjoy learning new technologies, solving algorithmic problems, and continuousl
 ---
 
 ## Currently Learning
-
+- C++
 - Python
 - Java
 - Data Structures & Algorithms
@@ -40,7 +40,7 @@ I enjoy learning new technologies, solving algorithmic problems, and continuousl
 - C++
 - SQL
 - Html,Javascript,CSS
-- 
+
 ### Technologies & Tools
 
 - Git
@@ -102,7 +102,9 @@ GitHub
 
 > https://github.com/tranthang-IT
 
-LinkedIn
+LinkedIn  
+
+> https://www.linkedin.com/in/th%E1%BA%AFng-tr%E1%BA%A7n-03a1a8384/?skipRedirect=true
 
 > Coming Soon
 
